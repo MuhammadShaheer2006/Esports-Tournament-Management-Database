@@ -9,3 +9,22 @@ tournaments        | Tournaments, their game, city, dates and prize pool
 tournament_teams   | Which teams entered which tournament (many to many)
 matches            | Every match, its scores and winners
 ```
+## What the SQL Script Covers
+- Tables with their primary keys, foreign keys, UNIQUE and NOT NULL constraints
+- Indexes on 'matches(match_date)' and 'players(country)'
+- INSERT, UPDATE and DELETE
+- SELECT with WHERE, LIKE, BETWEEN, ORDER BY and LIMIT
+- Aggregations with GROUP BY and HAVING
+- INNER, LEFT, RIGHT and FULL JOIN (simulated with UNION)
+- Subqueries, a derived table, UNION and EXCEPT 
+##How to run
+1. Open 'esports_tournament.sql' in DBeaver
+2. Run the tables and inserts inside it
+3. The script creates the 'esports_event_database', and after its filled with data from insert queries, run whatever query you want
+##Files
+- 'esports_tournament.sql': the full SQL database script
+- 'Esports_Tournament_Manager_Database.pdf': the project report
+- 'er_diagram.png': the ER diagram
+## About the data
+Teams, players, scores and prize pools come from the League of Legends World Championship 2025 and the IEM Cologne Major 2026. 
+Some data is made up on purpose such as the free agent Rookie, a test team that is added and deleted, and the upcoming Winter Showcase 2027. Registration dates and entry fees are sample values.
