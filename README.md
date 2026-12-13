@@ -20,12 +20,12 @@ matches            | Every match, its scores and winners
 - INNER, LEFT, RIGHT and FULL JOIN (simulated with UNION)
 - Subqueries, a derived table, UNION and EXCEPT
 
-##How to run
+## How to run
 1. Open 'esports_tournament.sql' in DBeaver
 2. Run the tables and inserts inside it
 3. The script creates the 'esports_event_database', and after its filled with data from insert queries, run whatever query you want
 
-##Files
+## Files
 - 'esports_tournament.sql': the full SQL database script
 - 'Esports_Tournament_Manager_Database.pdf': the project report
 - 'er_diagram.png': the ER diagram
