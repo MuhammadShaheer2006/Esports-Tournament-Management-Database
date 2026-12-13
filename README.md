@@ -22,7 +22,7 @@ matches            | Every match, its scores and winners
 
 ## How to run
 1. Open 'esports_tournament.sql' in DBeaver
-2. Press Ctrl + A and then ALT + X, if you have run the files individually before and already created tables before this an error might show up saying you already have that table, in this case just click on 'skip all' in the pop up window
+2. Press Ctrl + A and then ALT + X, if you have run the files individually before and already created tables before this, then an error might show up saying you already have that table created, in this case just click on 'skip all' in the pop up window
 3. The script creates the 'esports_event_database', and after its filled with data from insert queries, run whatever query you want
 
 ## Files
