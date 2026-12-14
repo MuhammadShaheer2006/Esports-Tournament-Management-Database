@@ -1,5 +1,6 @@
 # Esports Tournament Management Database
-A relational Database built through Maria DB to manage esports gaming tournaments. It stores teams, players, tournaments, team registrations and match results while also demonstrating CRUD operations, joins and aggregations with subqueries through sample queries, [Youtube Video Of Me Explaining](https://youtu.be/Qfy6fzAv1KE) 
+A relational Database built through Maria DB to manage esports gaming tournaments. It stores teams, players, tournaments, team registrations and match results while also demonstrating CRUD operations, joins and aggregations with subqueries through sample queries, [Youtube Video Of Me Explaining](https://youtu.be/Qfy6fzAv1KE)
+
 ## Tables
 ```
 Table              |       Purpose
@@ -26,7 +27,7 @@ matches            | Every match, its scores and winners
 
 ## Files
 - 'esports_tournament.sql': the full SQL database script
-- 'Esports_Tournament_Manager_Database.pdf': the project report
+- 'Esports_Tournament_Manager_Database.pdf': the project report with [Youtube Video Of Me Explaining](https://youtu.be/Qfy6fzAv1KE)
 - 'er_diagram.png': the ER diagram
 
 ## About the data
