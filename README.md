@@ -27,7 +27,7 @@ matches            | Every match, its scores and winners
 
 ## Files
 - 'esports_tournament.sql': the full SQL database script
-- 'Esports Tournament Management Database, Databases & Big Data (B103A Databases & Big Data (WS0926)).pdf': the project report with [Youtube Video Of Me Explaining](https://youtu.be/Qfy6fzAv1KE)
+- 'Esports Tournament Management Database.pdf': the project report with [Youtube Video Of Me Explaining](https://youtu.be/Qfy6fzAv1KE)
 - 'er_diagram.png': the ER diagram
 
 ## About the data
